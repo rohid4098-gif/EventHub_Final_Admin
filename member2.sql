@@ -1,0 +1,5 @@
+USE eventhub_db;
+CREATE TABLE IF NOT EXISTS categories (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(50) NOT NULL
+);
